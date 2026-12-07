@@ -1,0 +1,14 @@
+ipconfig
+
+
+route print 
+
+
+ping adresse_ip_destination
+
+ping adresse_ip_dest -i X avec X le TTL a modifier
+
+
+tracert adresse_ip
+
+tracert -h nbreDeSautDesire adresse_ip_dest
